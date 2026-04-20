@@ -3,12 +3,10 @@ Welcome to the sv08_max_backup wiki!
 
 Inputshaper 2026-04-20
 
-`21:20:59
+```21:20:59
 // Calculating the best input shaper parameters for x axis
-
 21:21:03
 // Fitted shaper 'zv' frequency = 59.6 Hz (vibrations = 16.4%, smoothing ~= 0.050)
-
 21:21:03
 // To avoid too much smoothing with 'zv', suggested max_accel <= 13800 mm/sec^2
 21:21:06
@@ -67,4 +65,4 @@ Inputshaper 2026-04-20
 // Shaper calibration data written to /tmp/calibration_data_y_20260420_211637.csv file
 21:21:25
 // The SAVE_CONFIG command will update the printer config file
-// with these parameters and restart the printer.`
+// with these parameters and restart the printer.```
