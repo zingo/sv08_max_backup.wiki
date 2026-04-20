@@ -5,8 +5,10 @@ Inputshaper 2026-04-20
 
 `21:20:59
 // Calculating the best input shaper parameters for x axis
+
 21:21:03
 // Fitted shaper 'zv' frequency = 59.6 Hz (vibrations = 16.4%, smoothing ~= 0.050)
+
 21:21:03
 // To avoid too much smoothing with 'zv', suggested max_accel <= 13800 mm/sec^2
 21:21:06
